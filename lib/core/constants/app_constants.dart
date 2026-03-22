@@ -37,9 +37,6 @@ class AppConstants {
   static const String prefPressureUnit = 'pref_pressure_unit';
   static const String prefDistanceUnit = 'pref_distance_unit';
   static const String prefNotificationsEnabled = 'pref_notifications_enabled';
-
-  // --- Default location (Jhelum, Pakistan) ---
-  static const String defaultCityName = 'Jhelum';
   static const double defaultLat = 32.9345;
   static const double defaultLon = 73.7310;
 
